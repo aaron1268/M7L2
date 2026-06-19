@@ -1,0 +1,7 @@
+0 kediler
+1 kopekler
+2 zebralar
+3 domuzlar
+4 zurafalar
+5 serceler
+6 guvercinler
